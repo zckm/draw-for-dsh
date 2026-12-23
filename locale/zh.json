@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "画图",
+    "description": "侧栏「画图」面板：连接 ComfyUI 文生图，左侧参数表单、右侧结果网格，进度与下载一目了然。",
+    "detail": "docs/DETAIL.md"
+  }
+}

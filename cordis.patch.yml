@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-plugin-draw
+      name: '@local/dsh-plugin-draw'

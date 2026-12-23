@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Draw",
+    "description": "Sidebar Draw panel: text-to-image via ComfyUI, with a parameter form on the left and a result grid on the right.",
+    "detail": "docs/DETAIL.md"
+  }
+}
